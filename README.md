@@ -28,7 +28,7 @@ python3 "jogo de batalha.py"
 
 O jogo é interativo e deve ser jogado por dois jogadores no mesmo terminal.
 
-* REGRAS DO JOGO:
+### Como funciona o jogo
 
 Cada Personagem vai ter: energia , ataque , vida , especial , nome , defesa ;
 
