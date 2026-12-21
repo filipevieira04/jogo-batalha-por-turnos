@@ -1,3 +1,5 @@
+# Jogo de Batalha por Turnos
+
 Este repositório contém um jogo de batalha medieval por turnos feito para dois jogadores
 
 ## Como rodar o projeto
